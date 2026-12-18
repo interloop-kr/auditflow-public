@@ -1,0 +1,12 @@
+{
+  "name": "interloop",
+  "description": "인터루프가 배포하는 Claude 플러그인",
+  "owner": { "name": "인터루프", "email": "ops@interloop.kr" },
+  "plugins": [
+    {
+      "name": "auditflow",
+      "source": "./plugins/auditflow",
+      "description": "회계감사 조서 초안 작성을 돕는 Claude 플러그인"
+    }
+  ]
+}
