@@ -1,0 +1,10 @@
+{
+  "name": "auditflow",
+  "displayName": "Auditflow (베타)",
+  "version": "0.7.43",
+  "description": "회계감사 조서 초안 작성을 돕는 Claude 플러그인입니다. 계정별 감사절차에 따라 조서 초안을 작성하고, 검산을 마친 조서를 담당 회계사에게 제공합니다.",
+  "author": {
+    "name": "인터루프"
+  },
+  "license": "Apache-2.0"
+}
